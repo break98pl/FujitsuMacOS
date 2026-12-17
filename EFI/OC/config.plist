@@ -364,6 +364,10 @@
 			<dict>
 				<key>hda-gfx</key>
 				<string>onboard-1</string>
+				<key>layout-id</key>
+				<data>
+				FQAAAA==
+				</data>
 			</dict>
 			<key>PciRoot(0x0)/Pci(0x1c,0x0)/Pci(0x0,0x0)</key>
 			<dict>
@@ -971,7 +975,7 @@
 				Rg==
 				</data>
 				<key>boot-args</key>
-				<string>keepsyms=1 debug=0x100 alcid=13 revpatch=sbvmm igfxonl=1</string>
+				<string>keepsyms=1 debug=0x100 alcid=21 revpatch=sbvmm igfxonl=1</string>
 				<key>csr-active-config</key>
 				<data>
 				AAAAAA==
